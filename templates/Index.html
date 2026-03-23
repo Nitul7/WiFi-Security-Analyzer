@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>WiFi Security Analyzer</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>🔐 WiFi Security Analyzer</h1>
+
+<button onclick="scanWifi()">Scan Networks</button>
+
+<table id="wifiTable">
+    <thead>
+        <tr>
+            <th>SSID</th>
+            <th>Signal</th>
+            <th>Encryption</th>
+            <th>Risk</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Rows will be inserted here by JS -->
+    </tbody>
+</table>
+
+
+<canvas id="signalChart"></canvas>
+
+
+</table>
+
+<canvas id="signalChart" width="400" height="200"></canvas>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
